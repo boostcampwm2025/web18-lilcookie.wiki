@@ -13,3 +13,6 @@
 - [25.12.10 수](회의록-2025.12.10)
 - [25.12.11 목](회의록-2025.12.11)
 - [25.12.12 금](회의록-2025.12.12)
+
+## 기술 문서
+- [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
