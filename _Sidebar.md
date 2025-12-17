@@ -24,6 +24,7 @@
 
 - [25.12.15 월](회의록-2025.12.15)
 - [25.12.16 화](회의록-2025.12.16)
+- [25.12.17 수](회의록-2025.12.17)
 
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
