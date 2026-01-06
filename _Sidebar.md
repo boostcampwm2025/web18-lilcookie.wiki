@@ -31,3 +31,4 @@
 
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
+- [Webhook](https://github.com/boostcampwm2025/web18-lilcookie/issues/24)
