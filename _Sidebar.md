@@ -23,11 +23,30 @@
 </div>
 </details>
 
+<details>
+<summary>2주차</summary>
+<div markdown="1">
+
 - [25.12.15 월](회의록-2025.12.15)
 - [25.12.16 화](회의록-2025.12.16)
 - [25.12.17 수](회의록-2025.12.17)
 - [25.12.18 목](회의록-2025.12.18)
 - [25.12.19 금](회의록-2025.12.19)
+
+</div>
+</details>
+
+<details>
+<summary>3주차</summary>
+<div markdown="1">
+
+- [26.01.05 월](회의록-2026.01.05)
+- [26.01.06 화](회의록-2026.01.06)
+- [26.01.07 수](회의록-2026.01.07)
+- [26.01.08 목](회의록-2026.01.08)
+
+</div>
+</details>
 
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
