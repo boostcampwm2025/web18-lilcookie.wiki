@@ -51,3 +51,6 @@
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
 - [Webhook](https://github.com/boostcampwm2025/web18-lilcookie/issues/24)
+
+## 쿠키콘
+- [26.01.07 수](쿠키콘-26.01.07)
