@@ -62,6 +62,18 @@
 </div>
 </details>
 
+<details>
+<summary>5주차</summary>
+<div markdown="1">
+
+- [26.01.19 월](회의록-2026.01.19)
+- [26.01.20 화](회의록-2026.01.20)
+- [26.01.21 수](회의록-2026.01.21)
+
+
+</div>
+</details>
+
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
 - [Webhook](https://github.com/boostcampwm2025/web18-lilcookie/issues/24)
