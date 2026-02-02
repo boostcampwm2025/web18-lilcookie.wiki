@@ -49,8 +49,8 @@ n8n 설정 시 필요한 **우리 서비스의 인증 정보**입니다.
 
 | 구분                  | 값 (Endpoint)                                                |
 | --------------------- | ------------------------------------------------------------ |
-| **Authorization URL** | `https://auth.teamstash.eupthere.uk/application/o/authorize` |
-| **Token URL**         | `https://auth.teamstash.eupthere.uk/application/o/token`     |
+| **Authorization URL** | `https://auth.teamstash.eupthere.uk/application/o/authorize/` |
+| **Token URL**         | `https://auth.teamstash.eupthere.uk/application/o/token/`     |
 | **Client ID**         | (위 2단계에서 발급받은 Client ID 입력)                       |
 | **Client Secret**     | (위 2단계에서 발급받은 Client Secret 입력)                   |
 
