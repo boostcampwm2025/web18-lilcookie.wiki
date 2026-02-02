@@ -78,11 +78,10 @@
 
 - **[🔔 [Lv.1] 링크 저장 시 슬랙 & 메일 실시간 알림](https://github.com/boostcampwm2025/web18-lilcookie/wiki/Example-Notification)**
 - **[🤖 [Lv.2] 슬랙 슬래시 명령어로 상세 저장 봇 만들기](https://github.com/boostcampwm2025/web18-lilcookie/wiki/Example-Notification)**
-- **[🧠 [Lv.3] AI 제미나이를 활용한 팀 내 지식 검색](https://github.com/boostcampwm2025/web18-lilcookie/wiki/Example-Gemini-Search)**
 
 ---
 
 ### 💡 다음 단계 팁
 
 - **Lv.1**은 우리 서비스의 **Webhook** 기능을 테스트하는 데 최적화되어 있습니다.
-- **Lv.2**와 **Lv.3**는 슬랙 앱 설정의 `Interactivity` 메뉴를 추가로 사용하게 됩니다. 각 문서에서 상세히 안내해 드릴게요.
+- **Lv.2**는 슬랙 앱 설정의 `Interactivity` 메뉴를 추가로 사용하게 됩니다. 각 문서에서 상세히 안내해 드릴게요.
