@@ -12,6 +12,8 @@
 
 ## 1. n8n에서 Redirect URL 복사하기 (준비물)
 
+![ex1](https://github.com/user-attachments/assets/d4e26163-a283-41b8-82d9-343140216428)
+
 우리 서비스에 앱을 등록할 때 n8n의 주소를 알려줘야 합니다.
 
 1. **n8n 접속** -> 왼쪽 메뉴의 **"+" 버튼** -> **Credentials**를 클릭합니다.
@@ -23,6 +25,8 @@
 ---
 
 ## 2. 우리 서비스에서 앱 등록하기
+
+![ex2](https://github.com/user-attachments/assets/be09ce56-4b3a-4f04-8fdc-4125975d5ad0)
 
 이제 복사한 주소를 들고 우리 서비스의 OAuth 연결 센터로 이동합니다.
 
