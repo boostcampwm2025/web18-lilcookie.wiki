@@ -18,11 +18,12 @@
 - [🚀 연동 시작하기: OAuth2 앱 발급](OAuth2-App-Registration)
 - [🔗 n8n 크레덴셜 등록 가이드](n8n-Integration-Guide)
 - [📚 API Reference](API-Reference)
-- [💡 n8n Cookbook (활용 예제)]
-    - [🤖 Slack 메시지 자동 저장](Example-Slack-Auto-Save)
-    - [📧 주간 링크 리포트 메일 발송](Example-Weekly-Email-Report)
-    - [🔔 실시간 링크 알림 (Discord)](Example-Webhook-Notification)
-    - [📊 Google Sheets 링크 백업](Example-Google-Sheets-Backup)
+
+## 💡 n8n Cookbook (활용 예제)
+- [🛠️ [Lv.0] 공통: 슬랙 봇 생성 및 n8n 연결](Example-Slack-Base-Setup)
+- [🔔 [Lv.1] 링크 저장 시 슬랙 & 메일 실시간 알림](Example-Notification)
+- [🤖 [Lv.2] 슬랙 슬래시 명령어로 상세 저장 봇 만들기](Example-Slack-Save-Bot)
+- [🧠 [Lv.3] AI 제미나이를 활용한 팀 내 지식 검색](Example-Gemini-Search)
 
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
