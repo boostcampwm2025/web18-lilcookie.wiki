@@ -23,7 +23,6 @@
 - [🛠️ [Lv.0] 공통: 슬랙 봇 생성 및 n8n 연결](Example-Slack-Base-Setup)
 - [🔔 [Lv.1] 링크 저장 시 슬랙 & 메일 실시간 알림](Example-Notification)
 - [🤖 [Lv.2] 슬랙 슬래시 명령어로 상세 저장 봇 만들기](Example-Slack-Save-Bot)
-- [🧠 [Lv.3] AI 제미나이를 활용한 팀 내 지식 검색](Example-Gemini-Search)
 
 ## 기술 문서
 - [Chrome Extension Introduction](Chrome-Extension-API-Introduction)
