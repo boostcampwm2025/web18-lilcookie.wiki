@@ -17,7 +17,7 @@
 ## 🔌 Integrations & API
 - [🚀 연동 시작하기: OAuth2 앱 발급](OAuth2-App-Registration)
 - [🔗 n8n 크레덴셜 등록 가이드](n8n-Integration-Guide)
-- [📚 API Reference (v1)](API-Reference)
+- [📚 API Reference](API-Reference)
 - [💡 n8n Cookbook (활용 예제)]
     - [🤖 Slack 메시지 자동 저장](Example-Slack-Auto-Save)
     - [📧 주간 링크 리포트 메일 발송](Example-Weekly-Email-Report)
